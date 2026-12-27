@@ -32,7 +32,7 @@ Long reads that explain the basics, written for students joining the club.
 
 ### Works on a phone
 
-Most visitors arrive from Instagram on a phone, so every page is laid out for a narrow screen first.
+Every page also has a layout for narrow screens.
 
 <p align="center"><img src="docs/images/phone.jpg" alt="Home page on a phone" width="300" /></p>
 
@@ -40,7 +40,7 @@ Most visitors arrive from Instagram on a phone, so every page is laid out for a 
 
 - **React 19 with Vite**, four routes with React Router: home, KLONAS, CubeSat systems and ground station.
 - **Framer Motion** for section reveals.
-- **Photos served as WebP**, converted at build time with imagemin, with PNG and JPEG kept as a fallback.
+- **Photos served as WebP**, with PNG and JPEG kept as a fallback.
 - **The contact form** posts to a Google Apps Script web app, so the club needs no server of its own.
 
 ## Run it
@@ -55,4 +55,4 @@ npm run build      # static files in dist/
 
 ## Credits
 
-Space Technology and Astronomy Club, King Mongkut's University of Technology Thonburi. Photos are the club's own.
+Space Technology and Astronomy Club, King Mongkut's University of Technology Thonburi. Some pages show satellite hardware from its manufacturers; those images belong to them.
